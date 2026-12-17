@@ -22,7 +22,7 @@ services:
       retries: 12
 
   rabbitmq:
-    image: rabbitmq:3.13-management      # management UI on http://localhost:15672
+    image: rabbitmq:4.2-management      # management UI on http://localhost:15672
     env_file: .env
     ports:
       - "127.0.0.1:5672:5672"
